@@ -27,13 +27,13 @@ const CATEGORIES = [
       {
         label: "Advanced Resurfacing",
         serviceIds: [
-          "microneedling", "nanoneedling", "nanoneedling-exosomes",
+          "microneedling",
           "microdermabrasion", "dermaplane-facial", "dermaplane-only"
         ]
       },
       {
         label: "Chemical Peels",
-        serviceIds: ["chemical-peel", "tca-peel", "acne-peel", "micro-peel", "herbal-peel"]
+        serviceIds: ["chemical-peel", "tca-peel", "acne-peel", "micro-peel"]
       },
       {
         label: "Laser Hair Removal",
@@ -56,7 +56,7 @@ const CATEGORIES = [
     subCategories: [
       {
         label: "Clinical & Functional",
-        serviceIds: ["iv-therapy", "gut-health", "health-optimization", "consultation-skin", "consultation-full"]
+        serviceIds: ["iv-therapy", "gut-health", "health-optimization"]
       },
       {
         label: "Pelvic Floor",
@@ -70,14 +70,6 @@ const CATEGORIES = [
     label: "Injectables",
     subCategories: [
       { label: "Aesthetic Injectables", serviceIds: ["botox", "neurotoxin-daxxify", "dermal-fillers", "prf-injections"] }
-    ]
-  },
-
-  {
-    id: "weight",
-    label: "Weight Management",
-    subCategories: [
-      { label: "Medical Weight Loss", serviceIds: ["semaglutide", "tirzepatide", "metabolic-reset"] }
     ]
   },
 
@@ -222,7 +214,7 @@ const SERVICES = [
     fullDescription: "No two signature facials are the same. Your esthetician begins with a thorough skin analysis, then builds a treatment using the best combination of cleansing, enzyme exfoliation, extractions, masking, and targeted serums for your skin on that particular day. Our most beloved service.",
     tags: ["Hydration", "Customized", "Glow", "Anti-aging"],
     duration: "60 min", price: "From $90", area: "Face & neck",
-    providerIds: ["kasden", "marci", "jaime"]
+    providerIds: ["marci", "jaime"]
   },
 
   {
@@ -340,7 +332,7 @@ const SERVICES = [
     fullDescription: "Perfect for those with limited time but seeking a professional skin boost. This concentrated treatment focuses on efficiency without compromising results, including cleansing, targeted exfoliation, and high-performance serums.",
     tags: ["Quick refresh", "Efficiency", "Glow", "On-the-go"],
     duration: "30 min", price: "$60", area: "Face",
-    providerIds: ["kasden", "marci", "jaime"]
+    providerIds: ["marci", "jaime"]
   },
 
   {
@@ -358,7 +350,7 @@ const SERVICES = [
     fullDescription: "Unsure of what your skin needs? This hybrid session begins with a comprehensive consultation and analysis, followed by a personalized facial treatment tailored to your skin's immediate condition. Perfect for first-time clients.",
     tags: ["Consultation", "Customized", "New clients", "Analysis"],
     duration: "75 min", price: "$100", area: "Face & neck",
-    providerIds: ["marci", "kasden", "jaime"]
+    providerIds: ["marci", "jaime"]
   },
 
   {
@@ -376,7 +368,7 @@ const SERVICES = [
     fullDescription: "Microdermabrasion uses a specialized device to gently sand away the thick outer layer of the skin. This non-invasive treatment is used to rejuvenate the skin and treat light scarring, discoloration, sun damage, and stretch marks.",
     tags: ["Exfoliation", "Resurfacing", "Glow", "Anti-aging"],
     duration: "60 min", price: "From $130", area: "Face & neck",
-    providerIds: ["kasden", "marci"]
+    providerIds: ["marci"]
   },
 
   {
@@ -385,7 +377,7 @@ const SERVICES = [
     fullDescription: "This treatment includes a medical-grade dermaplane to remove dead skin cells and vellus hair, followed by a customized facial protocol (cleansing, masking, and hydration) to leave your skin exceptionally smooth and radiant.",
     tags: ["Exfoliation", "Glow", "Hydration", "Customized"],
     duration: "60 min", price: "From $130", area: "Face & neck",
-    providerIds: ["kasden", "marci"]
+    providerIds: ["marci"]
   },
 
   {
@@ -394,7 +386,7 @@ const SERVICES = [
     fullDescription: "Our mini facial is designed to give you a clinical skin boost in half the time. Includes double cleansing, light exfoliation, and targeted serum application. Perfect as a maintenance treatment between full sessions.",
     tags: ["Quick refresh", "Maintenance", "Hydration", "On-the-go"],
     duration: "30 min", price: "$75", area: "Face",
-    providerIds: ["kasden", "marci", "jaime"]
+    providerIds: ["marci", "jaime"]
   },
 
   {
@@ -403,34 +395,7 @@ const SERVICES = [
     fullDescription: "A focused 30-minute session dedicated entirely to dermaplaning. This treatment removes the 'peach fuzz' and dead skin cells that can trap oil and dull your complexion, allowing for better product penetration and smoother makeup application.",
     tags: ["Exfoliation", "Smooth skin", "Product absorption"],
     duration: "30 min", price: "From $65", area: "Face",
-    providerIds: ["kasden", "marci", "jaime"]
-  },
-
-  {
-    id: "herbal-peel", name: "Herbal Peel", category: "laser", icon: "face",
-    description: "Natural botanical peel to resurface and revitalize the skin.",
-    fullDescription: "An alternative to traditional chemical peels, our herbal peel uses botanical extracts to stimulate cellular turnover and address texture, tone, and clarity without several days of harsh peeling.",
-    tags: ["Natural", "Resurfacing", "Revitalizing", "Botanical"],
-    duration: "45 min", price: "$150", area: "Face",
-    providerIds: ["kasden"]
-  },
-
-  {
-    id: "nanoneedling", name: "Nanoneedling", category: "laser", icon: "face",
-    description: "Gentle infusion therapy for enhanced product absorption and skin glow.",
-    fullDescription: "Nanoneedling uses microscopic silicone tips to create temporary channels in the skin, allowing targeted serums to penetrate 97% deeper. Ideal for those seeking the benefits of microneedling with zero downtime.",
-    tags: ["Infusion", "Glow", "No downtime", "Hydration"],
-    duration: "45 min", price: "From $125", area: "Face",
-    providerIds: ["kasden"]
-  },
-
-  {
-    id: "nanoneedling-exosomes", name: "Nanoneedling with Exosomes", category: "laser", icon: "face",
-    description: "Advanced regenerative therapy combining nanoneedling with potent exosomes.",
-    fullDescription: "This premium nanoneedling treatment uses clinical-grade exosomes — powerful signaling molecules that boost cellular repair and rejuvenation. Improves skin quality, texture, and radiance dramatically.",
-    tags: ["Regenerative", "Exosomes", "Advanced", "Glow"],
-    duration: "60 min", price: "$150", area: "Face",
-    providerIds: ["kasden"]
+    providerIds: ["marci", "jaime"]
   },
 
   {
@@ -439,7 +404,7 @@ const SERVICES = [
     fullDescription: "During the procedure, ultra-fine needles create controlled micro-injuries in the skin, stimulating your body's natural healing response and boosting collagen and elastin production. This process helps smooth fine lines, reduce acne scars, minimize pores, and restore a healthy, youthful glow. We use advanced medical-grade microneedling devices to ensure precision, safety, and visible results. Treatments can also be enhanced with PRF (Platelet-Rich Fibrin) for even greater rejuvenation through your body's own growth factors. Common treatment areas include face, neck, décolletage, and scalp. Downtime: mild redness for 24–48 hours, with smoother, brighter skin emerging over the following week.",
     tags: ["Collagen", "Acne scars", "Skin texture", "Anti-aging"],
     duration: "30–60 min", price: "From $60", area: "Face, neck, décolletage, scalp",
-    providerIds: ["regan", "kasden", "marci", "jaime", "vivian"]
+    providerIds: ["marci", "jaime", "vivian"]
   },
 
   {
@@ -475,7 +440,7 @@ const SERVICES = [
     fullDescription: "Our Sensi Peel uses a medical-grade blend of exfoliating acids to gently remove dull, damaged surface cells — revealing smoother texture, improved clarity, and a brighter, more even complexion. Each peel is selected based on your unique skin type and goals, whether addressing acne, pigmentation, fine lines, or overall rejuvenation. Treatments are quick, with minimal downtime and visible radiance within days.",
     tags: ["Exfoliation", "Pigmentation", "Acne", "Brightening"],
     duration: "30–60 min", price: "From $155", area: "Face",
-    providerIds: ["regan", "jaime"]
+    providerIds: ["jaime"]
   },
 
   // ── SCULPTING ──
@@ -485,7 +450,7 @@ const SERVICES = [
     fullDescription: "EmSculpt Neo combines HIFEM+ electromagnetic energy (which induces powerful muscle contractions impossible through voluntary exercise) with synchronized RF heating (which destroys fat cells). Clinical studies show an average of 25% more muscle and 30% less fat in the treatment area after a full protocol.",
     tags: ["Fat reduction", "Muscle building", "Non-invasive", "No downtime"],
     duration: "30 min per session", price: "From $750/session", area: "Abdomen, glutes, arms, calves",
-    providerIds: ["kasden", "jaime"]
+    providerIds: ["jaime"]
   },
 
   {
@@ -494,7 +459,7 @@ const SERVICES = [
     fullDescription: "EmFace is an FDA-cleared, non-invasive facial rejuvenation treatment that lifts, tones, and smooths the face without needles, surgery, or downtime. It works by combining two technologies—Synchronized Radiofrequency (RF) and High-Intensity Focused Electrical Stimulation (HIFES™)—to target both the skin and the underlying facial muscles.",
     tags: ["Facial lifting", "Skin toning", "Non-invasive", "No downtime"],
     duration: "20 min per session", price: "", area: "Face",
-    providerIds: ["kasden"]
+    providerIds: []
   },
 
   // ── WELLNESS ──
@@ -513,7 +478,7 @@ const SERVICES = [
     fullDescription: "Gut health plays a central role in overall wellness — including digestion, energy, immune function, hormone balance, and inflammation. When the gut is out of balance, it can contribute to symptoms such as bloating, reflux, constipation, diarrhea, brain fog, skin issues, and difficulty with weight or hormones. We take a root-cause, functional approach — looking beyond symptoms to identify underlying imbalances such as dysbiosis, inflammation, infections, or impaired digestion. Our structured, stepwise process restores gut health by removing triggers, replacing digestive support, repairing the gut lining, reinoculating beneficial bacteria, and rebalancing the microbiome for long-term function.",
     tags: ["Gut health", "Digestion", "Inflammation", "Functional medicine"],
     duration: "Ongoing program", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan", "vivian"]
+    providerIds: ["vivian"]
   },
 
   {
@@ -522,25 +487,7 @@ const SERVICES = [
     fullDescription: "Our health optimization appointments take a proactive, prevention-focused approach to your long-term health. During your initial consultation, we complete a comprehensive review of your history, symptoms, lifestyle, and goals. Based on your evaluation, we may recommend advanced lab testing to assess hormones, metabolism, nutrient status, and overall function. From there, we create a personalized plan that may include targeted lifestyle changes, nutrition, peptide therapy, and vitamin and mineral supplementation to optimize your health, energy, and longevity.",
     tags: ["Longevity", "Prevention", "Peptides", "Lab testing"],
     duration: "60–90 min (initial)", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan", "vivian"]
-  },
-
-  {
-    id: "consultation-skin", name: "Regular Skin Consultation", category: "wellness", icon: "face",
-    description: "In-depth analysis to build your personalized skincare roadmap.",
-    fullDescription: "A dedicated session to analyze your skin concern, current routine, and goals. We'll create a customized treatment plan and product recommendations tailored specifically to your skin type and budget.",
-    tags: ["Consultation", "Planning", "Skincare", "Analysis"],
-    duration: "30 min", price: "$30", area: "Face",
-    providerIds: ["kasden"]
-  },
-
-  {
-    id: "consultation-full", name: "Full Panel Consultation", category: "wellness", icon: "face",
-    description: "Comprehensive clinical assessment for deep-rooted skin and health goals.",
-    fullDescription: "A detailed panel-style consultation looking at both external skin health and supporting internal factors. Best for new clients seeking major transformations or addressing chronic concerns.",
-    tags: ["Comprehensive", "Consultation", "Advanced", "Clinical"],
-    duration: "60 min", price: "$60", area: "Face & systemic",
-    providerIds: ["kasden"]
+    providerIds: ["vivian"]
   },
 
   // ── LASHES & BROWS ──
@@ -550,7 +497,7 @@ const SERVICES = [
     fullDescription: "A lash lift gives your natural lashes a beautiful, upward curl that lasts for weeks. It makes your lashes appear longer and opens up the eyes without the need for extensions or daily curling.",
     tags: ["Lashes", "Low maintenance", "Eyes", "Natural beauty"],
     duration: "45 min", price: "From $55", area: "Eyelashes",
-    providerIds: ["kasden", "jazmyn"]
+    providerIds: ["jazmyn"]
   },
 
   {
@@ -559,7 +506,7 @@ const SERVICES = [
     fullDescription: "Brow lamination is a process of restructuring the brow hairs to keep them in a desired shape. It's the ultimate solution for eyebrows that lack symmetry or where the hairs follow a different pattern.",
     tags: ["Brows", "Grooming", "Fullness", "Symmetry"],
     duration: "45 min", price: "From $60", area: "Eyebrows",
-    providerIds: ["kasden", "marci", "jazmyn"]
+    providerIds: ["marci", "jazmyn"]
   },
 
   {
@@ -1021,7 +968,7 @@ const SERVICES = [
     fullDescription: "We also offer Daxxify and Jeuveau for patients seeking alternatives to traditional neurotoxins. Daxxify is notable for its extended duration — clinical data shows results lasting up to 6 months or more in many patients. Jeuveau is a modern, highly purified formulation optimized for aesthetic use. Your provider will recommend the best option based on your goals, anatomy, and treatment history. Initial consult includes assessment of facial features and personalized unit dosing recommendations.",
     tags: ["Anti-aging", "Long-lasting", "Daxxify", "Jeuveau"],
     duration: "30–60 min", price: "Consultation required", area: "Face",
-    providerIds: ["regan", "vivian"]
+    providerIds: ["vivian"]
   },
 
   {
@@ -1039,54 +986,26 @@ const SERVICES = [
     fullDescription: "Platelet-Rich Fibrin (PRF) injections use your body's own growth factors to stimulate collagen production, improve skin texture, and restore a more youthful appearance. This natural, additive-free treatment helps soften fine lines, improve elasticity, and enhance skin quality over time with minimal downtime. Ideal for the face, under-eyes, and areas of skin thinning or volume loss.",
     tags: ["Natural", "Collagen", "Under-eyes", "Skin quality"],
     duration: "30–60 min", price: "Consultation required", area: "Face, under-eyes",
-    providerIds: ["regan", "vivian"]
-  },
-
-  // ── WEIGHT ──
-  {
-    id: "semaglutide", name: "Semaglutide Program", category: "weight", icon: "body",
-    description: "Medical weight loss with weekly GLP-1 injections and clinical support.",
-    fullDescription: "Semaglutide is a GLP-1 receptor agonist that regulates appetite and blood sugar. Our program includes an initial consultation and lab work, personalized dosing, weekly injections, and ongoing clinical monitoring. Most patients experience meaningful weight loss within the first 4–8 weeks. Requires consultation prior to starting.",
-    tags: ["Medical weight loss", "GLP-1", "Clinically supervised", "Appetite regulation"],
-    duration: "Ongoing program", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan"]
-  },
-
-  {
-    id: "tirzepatide", name: "Tirzepatide Program", category: "weight", icon: "body",
-    description: "Dual GIP/GLP-1 agonist — the next generation of medical weight loss.",
-    fullDescription: "Tirzepatide acts on two separate hormone receptors (GIP and GLP-1) to more powerfully regulate appetite, blood sugar, and metabolism. Clinical trials show 15–20% body weight loss over treatment. Our program wraps the medication in comprehensive clinical support and goal tracking.",
-    tags: ["Medical weight loss", "Dual agonist", "Clinically supervised", "Advanced"],
-    duration: "Ongoing program", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan"]
-  },
-
-  {
-    id: "metabolic-reset", name: "Metabolic Reset & Weight Loss", category: "weight", icon: "body",
-    description: "Comprehensive, evidence-based weight loss combining nutrition, exercise, and metabolic support.",
-    fullDescription: "Our medical weight loss programs are designed to help you achieve sustainable results through a comprehensive, evidence-based approach. Each plan combines nutrition counseling, exercise guidance, and — when appropriate — metabolic or peptide support to optimize fat loss, muscle preservation, and overall health. We focus on creating realistic, personalized strategies that fit your lifestyle. You'll receive one-on-one support, ongoing progress monitoring, and education to build lasting habits for improved energy, body composition, and confidence.",
-    tags: ["Nutrition", "Lifestyle", "Peptides", "Sustainable results"],
-    duration: "60–90 min (initial)", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan"]
+    providerIds: ["vivian"]
   },
 
   // ── HORMONE & FUNCTIONAL HEALTH ──
   {
     id: "bhrt", name: "Bioidentical Hormone Replacement (BHRT)", category: "hormone", icon: "droplet",
     description: "Personalized hormone restoration using molecules identical to those your body produces.",
-    fullDescription: "Hormones play a vital role in regulating mood, metabolism, energy, sleep, and sexual health. Over time, natural hormone levels decline — often beginning in your 30s or 40s — leading to symptoms that can significantly impact quality of life. Bioidentical Hormone Replacement Therapy (BHRT) uses hormones that are molecularly identical to those your body produces, restoring balance and supporting long-term wellness. At Regan Aesthetics & Health, each BHRT plan is based on your unique lab values, symptoms, and goals, using precise doses of estrogen, progesterone, testosterone, DHEA, and thyroid support when appropriate. We take a functional, preventative approach — addressing the root cause of imbalance while optimizing overall health and vitality.",
+    fullDescription: "Hormones play a vital role in regulating mood, metabolism, energy, sleep, and sexual health. Over time, natural hormone levels decline — often beginning in your 30s or 40s — leading to symptoms that can significantly impact quality of life. Bioidentical Hormone Replacement Therapy (BHRT) uses hormones that are molecularly identical to those your body produces, restoring balance and supporting long-term wellness. At Aisling Wellness Center, each BHRT plan is based on your unique lab values, symptoms, and goals, using precise doses of estrogen, progesterone, testosterone, DHEA, and thyroid support when appropriate. We take a functional, preventative approach — addressing the root cause of imbalance while optimizing overall health and vitality.",
     tags: ["Hormones", "Energy", "Mood", "Longevity"],
     duration: "60–90 min (initial)", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan", "vivian"]
+    providerIds: ["vivian"]
   },
 
   {
     id: "pcos", name: "PCOS Management", category: "hormone", icon: "leaf",
     description: "Root-cause, individualized care for polycystic ovary syndrome.",
-    fullDescription: "Polycystic Ovary Syndrome (PCOS) is a complex hormonal and metabolic condition that can affect cycles, weight, energy, skin, and fertility. At Regan Aesthetics & Health, we take a root-cause, individualized approach to managing PCOS — focusing on balancing hormones, improving metabolic health, and supporting long-term wellness. Treatment may include targeted nutrition, exercise guidance, supplementation, and when appropriate, medication support to improve insulin sensitivity, regulate cycles, and reduce symptoms.",
+    fullDescription: "Polycystic Ovary Syndrome (PCOS) is a complex hormonal and metabolic condition that can affect cycles, weight, energy, skin, and fertility. At Aisling Wellness Center, we take a root-cause, individualized approach to managing PCOS — focusing on balancing hormones, improving metabolic health, and supporting long-term wellness. Treatment may include targeted nutrition, exercise guidance, supplementation, and when appropriate, medication support to improve insulin sensitivity, regulate cycles, and reduce symptoms.",
     tags: ["Women's health", "Hormones", "Metabolic health", "Fertility"],
     duration: "Ongoing program", price: "Consultation required", area: "Systemic",
-    providerIds: ["regan", "vivian"]
+    providerIds: ["vivian"]
   },
 
   // ── HAIR RESTORATION ──
@@ -1096,7 +1015,7 @@ const SERVICES = [
     fullDescription: "Restore fuller, healthier hair naturally with Platelet-Rich Fibrin (PRF) therapy. This regenerative treatment uses your body's own growth factors to stimulate dormant follicles, improve scalp circulation, and strengthen hair at the root — without synthetic additives. Over a series of treatments, PRF helps reduce shedding and encourages new growth for thicker, denser hair. Enhance your results with peptide therapy add-ons, which support follicle activity, boost collagen production, and extend the growth phase of your hair cycle from within. Together, PRF and peptides provide a powerful, inside-out approach to lasting hair restoration.",
     tags: ["Hair loss", "PRF", "Peptides", "Scalp health"],
     duration: "60–90 min", price: "Consultation required", area: "Scalp",
-    providerIds: ["regan", "vivian", "jaime"]
+    providerIds: ["vivian", "jaime"]
   },
 
   // ── TED HAIR RESTORATION ──
@@ -1131,83 +1050,6 @@ const SERVICES = [
 ];
 
 const PROVIDERS = [
-  {
-    id: "regan",
-    name: "Regan Bednorz",
-    title: "Physician Assistant & Founder",
-    credentials: "PA-C, MPAS",
-    years: 10, // adjust if needed
-    photo: "images/staff/ReganAntony.jpg",
-    avatarInitials: "RB",
-    avatarBg: "rgba(45,74,40,0.2)",
-    avatarColor: "#2d4a28",
-
-    bio: "Regan is a West Texas native and the founder of Regan Aesthetics and Health. As a dedicated Physician Assistant, she takes a personalized, root-cause approach to helping patients optimize their health and achieve their goals. Her background spans nutritional sciences, sports nutrition, oncology, emergency medicine, and family medicine, shaping her belief in proactive, preventative care rather than reactive treatment. Regan combines functional medicine with advanced aesthetic training to deliver natural, individualized results that support both internal health and outward confidence. Outside of her practice, she enjoys traveling, weight lifting, spending time outdoors, and cheering on Texas Tech with her family.",
-
-    specialties: [
-      "Bioidentical Hormone Replacement Therapy (BHRT)",
-      "Metabolic Reset & Medical Weight Loss",
-      "PCOS Management",
-      "Gut Health & Functional Medicine",
-      "Health Optimization & Preventative Care",
-      "Neurotoxin Injections (Daxxify, Jeuveau)",
-      "Platelet-Rich Fibrin (PRF) Injections",
-      "Microneedling",
-      "Chemical Peels",
-      "Hair Restoration (PRF)"
-    ],
-
-    bookingUrl: "https://www.optimantra.com/optimus/patient/patientaccess/servicesall?pid=SG1SbVp0cUZpMGdJWVFQMWV3Yks0UT09&lid=eHdZUUptN2daRFhBdFYxRUdTUitGQT09",
-    staffEmail: "regan@aislingwellness.com",
-    serviceIds: [
-      "bhrt",
-      "metabolic-reset",
-      "tirzepatide",
-      "pcos",
-      "gut-health",
-      "health-optimization",
-      "neurotoxin-daxxify",
-      "prf-injections",
-      "microneedling",
-      "chemical-peel",
-      "prf-hair"
-    ]
-  },
-
-  {
-    id: "kasden",
-    name: "Kasden Davis",
-    title: "Licensed Aesthetician & Owner",
-    credentials: "LE",
-    years: 5,
-    photo: "images/staff/Kasden-Davis.jpeg",
-    avatarInitials: "KD",
-    avatarBg: "rgba(154, 184, 138, 0.2)",
-    avatarColor: "#6b8560",
-    bio: "Kasden Davis is the owner of Kasden Aesthetics in Lubbock, Texas, and has been a licensed aesthetician since 2019. Specializing in dermaplaning, microneedling, and customized facials, she focuses on creating personalized skincare experiences that address each client’s unique needs. Living in a dry climate, she emphasizes hydration and skin barrier support to restore glow and maintain healthy, radiant skin year-round. Her goal is to provide results-driven treatments in a relaxing, supportive environment.",
-    specialties: ["Dermaplaning", "Microneedling", "Customized Facials", "Lash Lift", "Brow Lamination"],
-    bookingUrl: "https://www.kasdenaesthetics.com/",
-    staffEmail: "kasden@aislingwellness.com",
-    serviceIds: [
-      "microneedling",
-      "signature-facial",
-      "express-facial",
-      "not-sure-facial",
-      "emsculpt-neo",
-      "emface",
-      "microdermabrasion",
-      "dermaplane-facial",
-      "mini-facial",
-      "dermaplane-only",
-      "herbal-peel",
-      "nanoneedling",
-      "nanoneedling-exosomes",
-      "lash-lift",
-      "brow-lamination",
-      "consultation-skin",
-      "consultation-full"
-    ]
-  },
   {
     id: "marci",
     name: "Marci Puryear",
@@ -1632,7 +1474,7 @@ const REVIEWS = [
 
 const CREDENTIALS = [
   "Licensed specialists", "FDA-cleared technology", "CareCredit accepted",
-  "5-star rated in Lubbock", "95+ years of combined experience", "West Texas's premier med spa",
+  "5-star rated in Lubbock", "75+ years of combined experience", "West Texas's premier med spa",
 ];
 
 const HOME_SERVICES = [
@@ -1641,7 +1483,6 @@ const HOME_SERVICES = [
   { id: "sculpting", name: "Body sculpting", desc: "EmSculpt Neo & EmFace muscle building, fat reduction, and facial lifting.", icon: "body" },
   { id: "wellness", name: "IV & wellness", desc: "IV therapy, health optimization, and clinical consults.", icon: "droplet" },
   { id: "injectables", name: "Injectables", desc: "Botox, fillers, and PRF — natural, expert results.", icon: "needle" },
-  { id: "weight", name: "Weight loss", desc: "Semaglutide, tirzepatide, and medical programs.", icon: "scale" },
   { id: "hormone", name: "Hormone health", desc: "Bioidentical hormone replacement (BHRT) and PCOS.", icon: "scale" },
   { id: "acne", name: "Acne clinic", desc: "Face Reality certified clear skin programs.", icon: "face" },
   { id: "headspa", name: "Holistic headspa", desc: "Japanese scalp rituals and tranquil head therapy.", icon: "hands" },
